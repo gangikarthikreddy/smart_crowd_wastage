@@ -1,0 +1,62 @@
+{
+  "A": {
+    "name": "Section A - North Stand",
+    "coords": [
+      0,
+      0,
+      945,
+      360
+    ],
+    "capacity": 100,
+    "color": [
+      255,
+      0,
+      0
+    ]
+  },
+  "B": {
+    "name": "Section B - South Stand",
+    "coords": [
+      315,
+      0,
+      630,
+      360
+    ],
+    "capacity": 120,
+    "color": [
+      0,
+      255,
+      0
+    ]
+  },
+  "C": {
+    "name": "Section C - East Stand",
+    "coords": [
+      630,
+      360,
+      945,
+      720
+    ],
+    "capacity": 80,
+    "color": [
+      0,
+      0,
+      255
+    ]
+  },
+  "D": {
+    "name": "Section D - West Stand",
+    "coords": [
+      945,
+      0,
+      1260,
+      720
+    ],
+    "capacity": 90,
+    "color": [
+      255,
+      255,
+      0
+    ]
+  }
+}
